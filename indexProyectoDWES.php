@@ -41,9 +41,10 @@
         <div class="tema">
           <h2 class="tema__titulo"><span class="tema__numero">UT2</span> Instalación, configuración y documentación del entorno de desarrollo y del entorno de explotación</h2>
           <ul class="tema__practicas">
-            <li class="tema__practica tema__practica--pendiente"><a class="titulo-enlace" href="https://github.com/moisesdcsauces/MDCDAWProyectoDAW/blob/master/doc/USED-ServidorWeb.md" target="_blank">USED-ServidorWeb.md</a></li>
+            <li class="tema__practica tema__practica--pendiente"><a class="titulo-enlace" href="https://github.com/moisesdcsauces/MDCDAWProyectoDAW/blob/master/doc/USED-ServidorWeb.md" target="_blank">USED-ServidorDesarrollo.md</a></li>
             <li class="tema__practica tema__practica--pendiente"><a class="titulo-enlace" href="https://github.com/moisesdcsauces/MDCDAWProyectoDAW/blob/master/doc/W11ED-ClienteDesarrollo.md" target="_blank">W11ED-ClienteDesarrollo.md</a></li>
-            <li class="tema__practica tema__practica--pendiente"><a class="titulo-enlace" href="https://github.com/moisesdcsauces/MDCDAWProyectoDAW/blob/master/doc/PLESK-EntornoExplotacion.md" target="_blank">PLESK-EntornoExplotacion.md</a></li>
+            <li class="tema__practica tema__practica--pendiente"><a class="titulo-enlace" href="https://github.com/moisesdcsauces/MDCDAWProyectoDAW/blob/master/doc/PLESK-EntornoExplotacion.md" target="_blank">USEE-EntornoExplotacion.md</a></li>
+            <li class="tema__practica tema__practica--pendiente"><a class="titulo-enlace" href="https://github.com/moisesdcsauces/MDCDAWProyectoDAW/blob/master/doc/MDCGIT-EntornoDesarrollo.md" target="_blank">GIT-EntornoDesarrollo.md</a></li>
             <li class="tema__practica tema__practica--pendiente"><a class="titulo-enlace" href="doc/Funciones-Clases-PHP.pdf" target="_blank">Funciones-Clases-PHP.pdf</a></li>
           </ul>
         </div>
