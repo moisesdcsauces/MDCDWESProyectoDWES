@@ -74,7 +74,7 @@
         <div class="tema">
           <h2 class="tema__titulo"><span class="tema__numero">UT6</span> Aplicaciones web multicapa</h2>
           <ul class="tema__practicas">
-            <li class="tema__practica tema__practica--pendiente"></li>
+            <li class="tema__practica tema__practica--pendiente"><a class="titulo-enlace" href="../MDCDWESLoginLogoff/indexLoginLogoff.php">Login/Logoff Multicapa POO</a></li>
           </ul>
         </div>
 

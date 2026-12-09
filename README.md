@@ -21,6 +21,7 @@ Proyecto de la asignatura Desarrollo Web en Entorno Servidor: índice de los tem
 - [Tema 4: Técnicas de acceso a datos en PHP](https://github.com/moisesdcsauces/MDCDWESProyectoTema4)
 - [Tema 5: Desarrollo de aplicaciones web](https://github.com/moisesdcsauces/MDCDWESProyectoTema5)
 - [Tema 5: Aplicación LoginLogoff](https://github.com/moisesdcsauces/MDCDWESProyectoLoginLogoffTema5)
+- [Tema 6: Aplicación LoginLogoff Multicapa POO](https://github.com/moisesdcsauces/MDCDWESLoginLogoff)
 
 ## Errores
 
